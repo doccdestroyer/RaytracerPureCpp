@@ -1,0 +1,7 @@
+﻿  main.cpp
+C:\Projects\PersonalCoding\OpenGL_Test\OpenGL_Test\main.cpp(94,33): warning C4838: conversion from 'int' to 'unsigned char' requires a narrowing conversion
+C:\Projects\PersonalCoding\OpenGL_Test\OpenGL_Test\main.cpp(94,51): warning C4838: conversion from 'int' to 'unsigned char' requires a narrowing conversion
+C:\Projects\PersonalCoding\OpenGL_Test\OpenGL_Test\main.cpp(94,71): warning C4838: conversion from 'int' to 'unsigned char' requires a narrowing conversion
+C:\Projects\PersonalCoding\OpenGL_Test\OpenGL_Test\main.cpp(114,22): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Projects\PersonalCoding\OpenGL_Test\OpenGL_Test\main.cpp(120,38): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  OpenGL_Test.vcxproj -> C:\Projects\PersonalCoding\OpenGL_Test\x64\Debug\OpenGL_Test.exe
